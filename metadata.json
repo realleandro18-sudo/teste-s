@@ -1,0 +1,6 @@
+{
+  "name": "Brauliun & Rosane",
+  "description": "Site oficial do Espaço Brauliun & Rosane, salão especializado em arte capilar e loiros em Viseu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
